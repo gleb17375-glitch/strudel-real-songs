@@ -1,0 +1,14 @@
+setcpm(120/4)
+// tension - как ощущение сломанного велосипедного колеса
+// считать ритм в голове
+
+$DRUM: stack(
+  s("<hh - hh hh>*8").gain(".3 .6 .3 .8"),
+  s("<- - - ->*8"),
+  s("<- bd - ->*8")
+)._punchcard()
+
+$BASS: note("c2 ~ c2 eb2 ~ g1 ~ bb1")
+          .sound("sawtooth")
+          .lpf(500)
+          ._punchcard()
